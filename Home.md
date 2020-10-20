@@ -1,5 +1,7 @@
 ## Todo list
 
+++ Auto calculate FlashComplex periods
+
 Wave: set low base (percentage or color)
 
 Flash / FlashComplex: smoothen
