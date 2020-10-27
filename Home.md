@@ -4,8 +4,6 @@
 
 Wave: set low base (percentage or color)
 
-Flash / FlashComplex: smoothen
-
 FullColorEffect: return full color array
 
 different return functions:
